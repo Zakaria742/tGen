@@ -1,0 +1,3 @@
+/home/aira/Projects/tableGen/build/CMakeFiles/tGen.dir
+/home/aira/Projects/tableGen/build/CMakeFiles/edit_cache.dir
+/home/aira/Projects/tableGen/build/CMakeFiles/rebuild_cache.dir

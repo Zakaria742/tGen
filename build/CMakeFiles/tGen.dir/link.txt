@@ -1,0 +1,1 @@
+/usr/bin/cc CMakeFiles/tGen.dir/src/main.c.o CMakeFiles/tGen.dir/src/gen.c.o -o tGen 
